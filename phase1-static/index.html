@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈明珠 - 个人简历</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 遮罩层 -->
+    <div id="overlay"></div>
+
+    <!-- 导航栏 -->
+    <nav>
+        <button class="menu-toggle" id="menuOpen" aria-label="打开菜单">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul id="navMenu">
+            <li class="close-btn-container">
+                <button class="menu-close" id="menuClose" aria-label="关闭菜单">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </li>
+            
+            <li><a href="#about"><i class="fa-solid fa-user"></i> 关于我</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-screwdriver-wrench"></i> 技能</a></li>
+            <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> 教育经历</a></li>
+            <li><a href="#projects"><i class="fa-solid fa-code-branch"></i> 项目经历</a></li>
+            <li><a href="#honors"><i class="fa-solid fa-trophy"></i> 荣誉奖项</a></li>
+            <li><a href="#hobbies"><i class="fa-solid fa-heart"></i> 兴趣爱好</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- 个人基本信息 -->
+        <section id="profile">
+            <header>
+                <img src="image/photo.jpg" alt="陈明珠" class="profile-photo" onerror="this.src='https://via.placeholder.com/160x200?text=Photo'">
+                <div class="profile-info">
+                    <h1>陈明珠</h1>
+                    <div class="profile-subtitle">
+                        <i class="fa-solid fa-university"></i> 中国科学技术大学 · 少年班学院 · 计算机科学与技术本科在读
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>邮箱：<a href="mailto:chenmingzhu@mail.ustc.edu.cn" class="link-underline">chenmingzhu@mail.ustc.edu.cn</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub：<a href="https://github.com/Brilliant-Pig-CN/" target="_blank" class="link-underline">Brilliant-Pig-CN</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>手机：<a href="tel:19146752024" class="link-underline">191-4675-2024</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-brands fa-qq"></i>
+                            <span>QQ：1394118079</span>
+                        </div>
+                        <div class="contact-item" style="grid-column: 1 / -1;">
+                            <i class="fa-brands fa-kaggle"></i>
+                            <span>Kaggle：<a href="https://www.kaggle.com/brilliantpig" target="_blank" class="link-underline">https://www.kaggle.com/brilliantpig</a></span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about">
+            <h2><i class="fa-solid fa-address-card"></i> 关于我</h2>
+            <p>就读于中国科学技术大学少年班学院，专业为计算机科学与技术。</p>
+            <p>具备扎实的数理基础与算法能力，以人工智能（AI）为核心发展方向。</p>
+            <p>本人自主学习能力强，能够快速学习、实践、运用所学知识。</p>
+        </section>
+
+        <!-- 技能 (添加了 specific class 用于上色) -->
+        <section id="skills">
+            <h2><i class="fa-solid fa-layer-group"></i> 技能</h2>
+            <div class="skills-grid">
+                <div class="skill-card card-python">
+                    <i class="fa-brands fa-python skill-icon"></i>
+                    <span class="skill-name">Python</span>
+                </div>
+                <div class="skill-card card-cpp">
+                    <i class="fa-solid fa-file-code skill-icon"></i>
+                    <span class="skill-name">C / C++</span>
+                </div>
+                <div class="skill-card card-verilog">
+                    <i class="fa-solid fa-microchip skill-icon"></i>
+                    <span class="skill-name">Verilog</span>
+                </div>
+                <div class="skill-card card-js">
+                    <i class="fa-brands fa-js skill-icon"></i>
+                    <span class="skill-name">JavaScript / TS</span>
+                </div>
+                <div class="skill-card card-react">
+                    <i class="fa-brands fa-react skill-icon"></i>
+                    <span class="skill-name">React.js</span>
+                </div>
+                <div class="skill-card card-node">
+                    <i class="fa-brands fa-node skill-icon"></i>
+                    <span class="skill-name">Node.js</span>
+                </div>
+                <div class="skill-card card-html">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <span class="skill-name">HTML5 / CSS3</span>
+                </div>
+                <div class="skill-card card-latex">
+                    <!-- 更改为数学根号图标，更符合 LaTeX 语境 -->
+                    <i class="fa-solid fa-square-root-variable skill-icon"></i>
+                    <span class="skill-name">LaTeX</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 教育经历 -->
+        <section id="education">
+            <h2><i class="fa-solid fa-graduation-cap"></i> 教育经历</h2>
+            <div class="timeline-item hover-card">
+                <div class="item-header">
+                    <span class="item-title">中国科学技术大学</span>
+                    <span class="item-meta"><i class="fa-regular fa-calendar"></i> 2024 - 2028</span>
+                </div>
+                <span class="item-subtitle">少年班学院 | 计算机科学与技术</span>
+                <p>主修课程：人工智能数学原理与算法、数据结构、人工智能与机器学习基础</p>
+            </div>
+        </section>
+
+        <!-- 项目经历 -->
+        <section id="projects">
+            <h2><i class="fa-solid fa-laptop-code"></i> 项目经历</h2>
+            <div class="timeline-item hover-card">
+                <div class="item-header">
+                    <span class="item-title">新荷学者：基于感知校正的多模态大模型推理优化研究</span>
+                    <span class="item-meta"><i class="fa-regular fa-calendar"></i> 2025.09 - 至今</span>
+                </div>
+                <ul class="project-details">
+                    <li>针对多模态大模型（MLLM）在复杂推理任务中因感知偏差导致的逻辑链崩塌问题，提出一种基于强化学习的协同优化方案。</li>
+                    <li>提出 <strong>Mixed-Policy GRPO 算法</strong>，打破传统 GRPO 仅依赖 On-policy 数据的局限，引入 Off-policy 高质量感知轨迹进行联合优势估计。</li>
+                    <li>推导并实现 Off-policy 重要性采样比率校正机制，有效解决了目标策略与行为策略的分布差异，在训练中纠正高置信度的感知错误。</li>
+                    <li>设计基于 Policy Shaping 的正则化项，通过压缩重要性权重变换，解决混合策略训练中的熵崩溃（Entropy Collapse）问题，显著提升模型探索能力与推理鲁棒性。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 荣誉奖项 -->
+        <section id="honors">
+            <h2><i class="fa-solid fa-medal"></i> 荣誉奖项</h2>
+            <ul class="honor-list">
+                <li class="hover-card">
+                    <span><i class="fa-solid fa-award" style="color: var(--color-secondary); margin-right: 8px;"></i> 第二届全球数智教育创新大赛 AI for Science赛道高性能优化组银奖</span>
+                    <span class="honor-date">2025年11月</span>
+                </li>
+                <li class="hover-card">
+                    <span><i class="fa-solid fa-award" style="color: var(--color-accent); margin-right: 8px;"></i> 长三角研究型大学联盟-联合汽车电子USP创新营优秀学员</span>
+                    <span class="honor-date">2025年8月</span>
+                </li>
+
+                <li class="hover-card">
+                    <span><i class="fa-solid fa-award" style="color: #e6c92e; margin-right: 8px;"></i> 优秀学生奖学金金奖</span>
+                    <span class="honor-date">2024年12月</span>
+                </li>
+                <li class="hover-card">
+                    <span><i class="fa-solid fa-star" style="color: var(--color-accent); margin-right: 8px;"></i> 2024 EXCELLENT NEW STUDENT AWARD</span>
+                    <span class="honor-date">2024年</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 兴趣爱好 -->
+        <section id="hobbies">
+            <h2><i class="fa-solid fa-icons"></i> 兴趣爱好</h2>
+            <div class="hobby-list">
+                <div class="hobby-item"><i class="fa-solid fa-table-tennis-paddle-ball"></i> 乒乓球</div>
+                <div class="hobby-item"><i class="fa-solid fa-microphone-lines"></i> 唱歌</div>
+                <div class="hobby-item"><i class="fa-solid fa-music"></i> 弹钢琴</div>
+                <div class="hobby-item"><i class="fa-solid fa-book-open"></i> 阅读</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" title="返回顶部"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <footer>
+        &copy; 2026 chenmingzhu. All Rights Reserved.
+    </footer>
+
+    <script>
+        // 1. 返回顶部按钮逻辑
+        const backToTopButton = document.getElementById("backToTop");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopButton.style.display = "flex";
+            } else {
+                backToTopButton.style.display = "none";
+            }
+        };
+        backToTopButton.addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        // 2. 侧边栏菜单逻辑
+        const menuOpen = document.getElementById('menuOpen');
+        const menuClose = document.getElementById('menuClose');
+        const navMenu = document.getElementById('navMenu');
+        const overlay = document.getElementById('overlay');
+        const navLinks = document.querySelectorAll('nav ul li a');
+
+        function openMenu() {
+            navMenu.classList.add('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            navMenu.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        menuOpen.addEventListener('click', openMenu);
+        menuClose.addEventListener('click', closeMenu);
+        overlay.addEventListener('click', closeMenu);
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+    </script>
+</body>
+</html>
