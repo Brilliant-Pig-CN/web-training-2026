@@ -1,7 +1,8 @@
+import myPhoto from '../assets/photo.jpg'
 export const profileData = {
   name: "陈明珠",
   title: "中国科学技术大学 · 少年班学院 · 计算机科学与技术本科在读",
-  photo: "image/photo.jpg",
+  photo: myPhoto,
   contacts: [
     { icon: "fa-envelope", label: "邮箱", value: "chenmingzhu@mail.ustc.edu.cn", type: "email" },
     { icon: "fa-github", label: "GitHub", value: "Brilliant-Pig-CN", type: "github" },
